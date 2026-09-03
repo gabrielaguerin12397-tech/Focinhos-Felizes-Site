@@ -160,6 +160,69 @@ export const donationItems: DonationProduct[] = [
 
 export const posts = [
   {
+    title: "Antes de adotar um cão ou gato: 12 perguntas para uma decisão responsável",
+    subtitle: "Refletir sobre rotina, custos e compromisso ajuda a encontrar um companheiro compatível e reduz o risco de devolução.",
+    category: "Adoção responsável",
+    summary: "Confira 12 perguntas essenciais para avaliar tempo, orçamento, moradia e perfil familiar antes de adotar um cão ou gato.",
+    image: "/assets/blog-perguntas-antes-adocao-2026-09-03.png",
+    content: "A adoção transforma a vida de um animal, mas também muda a rotina de quem o recebe. Antes de escolher pela aparência ou pela emoção do primeiro encontro, vale conversar com todas as pessoas da casa e avaliar, com honestidade, se a família está preparada para um compromisso que pode durar muitos anos.",
+    body: [
+      "Não existe família perfeita, mas existe decisão bem informada. Alimentação, cuidados veterinários, adaptação da casa, passeios, limpeza e companhia passam a fazer parte do cotidiano. Quando essas responsabilidades são discutidas antes da chegada, o vínculo começa com expectativas mais realistas.",
+      "As perguntas abaixo não servem para desestimular a adoção. Elas ajudam a identificar o tipo de animal mais compatível com a rotina disponível e mostram quais preparativos devem ser feitos. Leve as respostas para a conversa com a ONG: o histórico conhecido do animal pode orientar uma escolha mais segura para todos."
+    ],
+    steps: [
+      {
+        title: "Todos na casa concordam com a adoção?",
+        text: "Converse com adultos, crianças e outras pessoas que participam da rotina. Definam quem será o responsável legal e quem cuidará de alimentação, limpeza, passeios e consultas. Um animal não deve chegar como surpresa, pois a convivência depende do compromisso coletivo."
+      },
+      {
+        title: "Quanto tempo posso oferecer todos os dias?",
+        text: "Considere horários de trabalho, deslocamentos, estudos e viagens. Filhotes exigem supervisão e educação frequentes; adultos e idosos também precisam de companhia, atividade e cuidados. Avalie quem atenderá o pet quando a rotina mudar ou o responsável principal estiver ausente."
+      },
+      {
+        title: "Meu orçamento comporta os custos contínuos?",
+        text: "Some alimentação adequada, vacinas, vermifugação, antiparasitários, consultas, exames, higiene e acessórios. Reserve também um valor para emergências. A taxa de adoção, quando existe, representa apenas uma pequena parte do custo ao longo da vida."
+      },
+      {
+        title: "A moradia é segura e permite animais?",
+        text: "Confirme regras do imóvel ou condomínio e avalie janelas, sacadas, portões, muros e rotas de fuga. Gatos precisam de telas de proteção; cães necessitam de barreiras firmes e local protegido do sol e da chuva. Espaço grande não substitui interação e atividade."
+      },
+      {
+        title: "Qual nível de energia combina com minha rotina?",
+        text: "Um animal muito ativo pode sofrer em uma casa sem tempo para passeios e brincadeiras, enquanto um pet tranquilo pode não acompanhar uma rotina intensa. Pergunte à ONG sobre comportamento observado, necessidades de exercício e capacidade de permanecer sozinho."
+      },
+      {
+        title: "Estou preparado para o período de adaptação?",
+        text: "Nos primeiros dias podem ocorrer medo, vocalização, xixi fora do lugar, pouco apetite ou dificuldade para dormir. Mudanças devem ser graduais. Paciência, rotina previsível e orientação profissional ajudam mais do que punições ou expectativas de comportamento perfeito."
+      },
+      {
+        title: "Como será a convivência com crianças e outros animais?",
+        text: "Informe à ONG idade e comportamento de todos os moradores e pets. Planeje apresentações graduais, supervisione interações com crianças e mantenha recursos separados no início. Compatibilidade deve ser avaliada pelo perfil individual, não apenas por espécie, raça ou porte."
+      },
+      {
+        title: "Consigo cuidar do animal quando ele envelhecer?",
+        text: "Com o passar dos anos, podem surgir consultas mais frequentes, medicamentos, adaptações de mobilidade e mudanças na alimentação. A adoção inclui todas as fases da vida. Pense se a família poderá oferecer conforto e acompanhamento mesmo quando as necessidades aumentarem."
+      },
+      {
+        title: "O que farei em viagens, mudanças ou separações?",
+        text: "Defina uma rede de apoio confiável e inclua o animal nos planos de longo prazo. Mudança de cidade, nascimento de filhos ou alteração de relacionamento não elimina a responsabilidade assumida. Hospedagem, transporte e documentação também precisam entrar no planejamento."
+      },
+      {
+        title: "Busco um animal real ou uma expectativa idealizada?",
+        text: "Cor, tamanho ou semelhança com determinada raça não garantem personalidade. Conheça o pet, escute quem cuidou dele e aceite que haverá aprendizagem dos dois lados. Fotos despertam interesse, mas comportamento e necessidades devem orientar a decisão."
+      },
+      {
+        title: "Tenho disposição para educar sem violência?",
+        text: "Comportamentos desejados são construídos com manejo do ambiente, repetição e reforço positivo. Gritos, intimidação e castigos causam medo e podem piorar problemas. Quando houver dificuldade, procure veterinário e profissional de comportamento que trabalhe com métodos respeitosos."
+      },
+      {
+        title: "Estou disposto a manter contato e pedir ajuda?",
+        text: "Leia o termo de adoção, esclareça dúvidas e atualize identificação e contatos. Muitas ONGs orientam o período inicial e precisam saber cedo quando surge uma dificuldade. Pedir ajuda antes que o problema cresça protege o animal e fortalece a adoção."
+      }
+    ],
+    closing: "Se alguma resposta ainda estiver indefinida, transforme-a em preparação: faça um orçamento, instale telas, organize uma rede de apoio e converse com a ONG. Esperar o momento adequado também é uma atitude responsável. Quando a decisão estiver madura, procure um animal cujo perfil combine com a vida real da família e ofereça tempo para que a confiança seja construída."
+  },
+  {
     title: "Como apresentar um novo pet aos animais da casa: passo a passo para uma adaptação segura",
     subtitle: "Uma aproximação gradual, com espaços separados e respeito aos sinais de cada animal, ajuda a construir uma convivência tranquila.",
     category: "Comportamento e adaptação",
