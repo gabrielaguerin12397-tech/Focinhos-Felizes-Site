@@ -1,4 +1,5 @@
 export const metadata = {
+  alternates: { canonical: "/eventos" },
   title: "Eventos",
   description: "Calendário de feiras, bazares, mutirões e campanhas beneficentes."
 };

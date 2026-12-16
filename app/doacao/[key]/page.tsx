@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: ProductPageProps) {
   if (!product) return {};
 
   return {
-    title: `${product.name} | Doacao Focinhos Felizes`,
+    title: `Doação em Manaus: ${product.name}`,
     description: product.description,
     alternates: {
       canonical: `${site.url}/doacao/${product.key}`

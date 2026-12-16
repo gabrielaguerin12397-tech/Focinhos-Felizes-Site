@@ -1,6 +1,7 @@
 const projects = ["Castração Solidária", "Resgates", "Educação Animal", "Feiras de Adoção", "Empresa Amiga", "Apadrinhamento"];
 
 export const metadata = {
+  alternates: { canonical: "/projetos" },
   title: "Projetos",
   description: "Conheça os projetos da Focinhos Felizes."
 };

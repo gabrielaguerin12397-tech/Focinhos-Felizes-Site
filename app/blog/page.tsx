@@ -1,6 +1,7 @@
 import { BlogList } from "@/components/blog-list";
 
 export const metadata = {
+  alternates: { canonical: "/blog" },
   title: "Blog e Notícias",
   description: "Resgates, adoções, campanhas, eventos e dicas de cuidado animal."
 };

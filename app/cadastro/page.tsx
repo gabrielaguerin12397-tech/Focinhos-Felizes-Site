@@ -1,4 +1,5 @@
 export const metadata = {
+  alternates: { canonical: "/cadastro" },
   title: "Quero Ajudar",
   description: "Cadastre-se para adotar, doar, apadrinhar ou acompanhar campanhas da Focinhos Felizes."
 };

@@ -1,4 +1,5 @@
 export const metadata = {
+  alternates: { canonical: "/apadrinhamento" },
   title: "Apadrinhamento",
   description: "Apadrinhe mensalmente um animal acolhido pela Focinhos Felizes."
 };

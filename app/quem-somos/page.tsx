@@ -1,4 +1,5 @@
 export const metadata = {
+  alternates: { canonical: "/quem-somos" },
   title: "Quem Somos",
   description: "História, missão, visão e valores da ONG Focinhos Felizes."
 };

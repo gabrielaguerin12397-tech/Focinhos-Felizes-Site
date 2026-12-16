@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: AnimalPageProps) {
   const especie = animal.especie === "Cão" ? "cachorro" : "gato";
 
   return {
-    title: `${animal.nome} para adoção em Manaus | Focinhos Felizes`,
+    title: `${animal.nome} para adoção em Manaus`,
     description: `${animal.nome} é um ${especie} ${animal.cor.toLowerCase()}, ${animal.porte.toLowerCase()}, ${animal.idade}, disponível para adoção responsável em Manaus.`,
     alternates: {
       canonical: `${site.url}/adocao/${getAnimalSlug(animal)}`
@@ -46,7 +46,7 @@ export default async function AnimalProfilePage({ params, searchParams }: Animal
     name: `${animal.nome} para adoção em Manaus`,
     description: animal.historia,
     url: `${site.url}/adocao/${getAnimalSlug(animal)}`,
-    image: `${site.url}${animal.foto}`,
+    image: new URL(animal.foto, site.url).href,
     about: {
       "@type": "AnimalShelter",
       name: site.name,

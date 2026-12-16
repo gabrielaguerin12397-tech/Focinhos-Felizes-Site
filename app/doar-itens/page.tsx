@@ -5,6 +5,7 @@ export const dynamic = "force-dynamic";
 export const revalidate = 0;
 
 export const metadata = {
+  alternates: { canonical: "/doacao" },
   title: "Doação por Item",
   description: "Doe ração, vacina, cobertor, vermífugo ou kit higiene para animais acolhidos."
 };

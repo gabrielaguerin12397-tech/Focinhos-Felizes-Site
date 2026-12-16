@@ -5,6 +5,7 @@ export const dynamic = "force-dynamic";
 export const revalidate = 0;
 
 export const metadata = {
+  alternates: { canonical: "/adocao" },
   title: "Adoção de cães e gatos em Manaus",
   description: "Conheça cães e gatos disponíveis para adoção responsável em Manaus com a ONG Focinhos Felizes."
 };

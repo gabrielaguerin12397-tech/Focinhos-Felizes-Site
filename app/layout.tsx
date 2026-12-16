@@ -8,7 +8,7 @@ import { Assistant } from "@/components/assistant";
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Adoção de cães e gatos em Manaus | Focinhos Felizes",
+    default: "Focinhos Felizes | ONG de proteção animal em Manaus",
     template: "%s | Focinhos Felizes"
   },
   description: "ONG animal em Manaus com adoção responsável de cães e gatos, doações para animais resgatados, apadrinhamento e campanhas de proteção animal.",
@@ -19,14 +19,10 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Focinhos Felizes",
     description: "Adoção de cães e gatos em Manaus, doações para animais resgatados e apoio à causa animal.",
-    url: site.url,
     siteName: site.name,
     images: ["/assets/caramel-dog.png"],
     locale: "pt_BR",
     type: "website"
-  },
-  alternates: {
-    canonical: site.url
   },
   robots: {
     index: true,

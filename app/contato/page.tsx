@@ -1,6 +1,7 @@
 import { site } from "@/lib/site";
 
 export const metadata = {
+  alternates: { canonical: "/contato" },
   title: "Contato",
   description: "Fale com a ONG Focinhos Felizes pelo WhatsApp, e-mail ou Instagram."
 };

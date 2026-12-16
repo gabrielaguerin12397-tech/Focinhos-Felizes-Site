@@ -1,4 +1,5 @@
 export const metadata = {
+  alternates: { canonical: "/denuncias" },
   title: "Denúncias e Resgate",
   description: "Envie pedidos de resgate e denúncias para avaliação conforme recursos e urgência."
 };

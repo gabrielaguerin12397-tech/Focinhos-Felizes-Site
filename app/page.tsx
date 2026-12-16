@@ -1,13 +1,14 @@
 import Link from "next/link";
-import { donationItems } from "@/lib/data";
+import { getShopProducts } from "@/lib/shop";
 import { getAnimals } from "@/lib/animals";
 import { site } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
 export const revalidate = 0;
+export const metadata = { alternates: { canonical: "/" } };
 
 export default async function HomePage() {
-  const animals = await getAnimals();
+  const [animals, products] = await Promise.all([getAnimals(), getShopProducts()]);
 
   return (
     <main>
@@ -41,8 +42,8 @@ export default async function HomePage() {
           <p>Para quem não pode adotar agora, a doação por item mostra exatamente como a ajuda chega aos animais.</p>
         </div>
         <div className="mini-donation-grid">
-          {donationItems.slice(2).map((item) => (
-            <Link key={item.key} href="/doacao#lojinha"><span>R$ {item.price}</span><strong>{item.name}</strong></Link>
+          {products.slice(-5).map((item) => (
+            <Link key={item.key} href={`/doacao/${item.key}`}><span>R$ {item.price.toLocaleString("pt-BR")}</span><strong>{item.name}</strong></Link>
           ))}
         </div>
       </section>
@@ -53,7 +54,7 @@ export default async function HomePage() {
           {animals.slice(0, 3).map((animal) => (
             <article key={animal.id}>
               <img src={animal.foto} alt={animal.nome} />
-              <div><strong>{animal.nome}</strong><span>{animal.personalidade}</span></div>
+              <div><strong><Link href={`/adocao/${animal.id}`}>{animal.nome}</Link></strong><span>{animal.personalidade}</span></div>
             </article>
           ))}
         </div>

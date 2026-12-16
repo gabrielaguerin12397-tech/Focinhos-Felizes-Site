@@ -1,4 +1,5 @@
 export const metadata = {
+  alternates: { canonical: "/transparencia" },
   title: "Transparência",
   description: "Prestação de contas, receitas, despesas e projetos realizados pela Focinhos Felizes."
 };

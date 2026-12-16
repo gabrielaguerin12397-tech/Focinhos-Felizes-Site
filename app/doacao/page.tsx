@@ -5,6 +5,7 @@ export const dynamic = "force-dynamic";
 export const revalidate = 0;
 
 export const metadata = {
+  alternates: { canonical: "/doacao" },
   title: "Doações",
   description: "Doe para a Focinhos Felizes pela lojinha solidária com checkout Asaas."
 };
