@@ -160,6 +160,61 @@ export const donationItems: DonationProduct[] = [
 
 export const posts = [
   {
+    title: "Fogos de artifício e pets: 10 passos para proteger cães e gatos nas festas de fim de ano",
+    subtitle: "Prepare a casa antes do Réveillon e ajude seu animal a enfrentar os estampidos com mais segurança.",
+    category: "Bem-estar animal",
+    summary: "Confira um guia de prevenção de fugas, manejo do medo e preparação de cães e gatos para os fogos de Natal e Ano-Novo.",
+    image: "/assets/blog-fogos-pets-2026-12-22.png",
+    content: "As celebrações de fim de ano podem ser momentos de alegria para as famílias, mas os estampidos e clarões dos fogos de artifício podem assustar cães e gatos. Para um animal resgatado, que ainda está conhecendo seu novo lar, essas mudanças também podem representar uma experiência difícil. A preparação antecipada ajuda a reduzir riscos e a oferecer conforto.",
+    body: [
+      "Cada animal manifesta medo de maneira diferente. Alguns se escondem, outros procuram companhia, tremem ou tentam escapar. Observe como seu companheiro reage aos ruídos e adapte o ambiente às necessidades dele. O objetivo é oferecer segurança física e permitir que o animal encontre um lugar onde se sinta protegido.",
+      "O Conselho Federal de Medicina Veterinária (CFMV) recomenda medidas preventivas e a preferência por celebrações sem estampidos. A organização britânica de proteção animal RSPCA também orienta preparar refúgios familiares e procurar aconselhamento veterinário quando o medo é intenso. Confira como colocar essas orientações em prática antes das festas."
+    ],
+    steps: [
+      {
+        title: "Comece o planejamento antes da festa",
+        text: "Converse com todos os moradores sobre os horários das comemorações e defina quem ficará responsável pelos animais. Se houver visitas, explique que portas e portões precisam permanecer fechados. Organize água, alimentação e locais de descanso antes de receber os convidados."
+      },
+      {
+        title: "Confira telas, portões e identificação",
+        text: "Verifique a fixação das telas de proteção, o funcionamento das fechaduras e a existência de possíveis frestas. Mantenha uma foto atual do animal e confira os dados de contato da plaquinha e do cadastro do microchip, quando houver. Essas informações ajudam na localização caso ocorra uma fuga."
+      },
+      {
+        title: "Escolha um refúgio confortável",
+        text: "Identifique um cômodo interno onde o animal já goste de descansar. Ofereça uma cama, mantas e objetos familiares. Gatos podem preferir uma caixa aberta, um esconderijo ou uma prateleira segura. Deixe água disponível e permita que o animal escolha onde permanecer."
+      },
+      {
+        title: "Reduza a exposição ao barulho e aos clarões",
+        text: "Feche cortinas e acessos externos antes dos fogos, mantendo ventilação e temperatura confortáveis, especialmente no calor de Manaus. Música familiar ou televisão em volume moderado podem ajudar a suavizar os ruídos. Evite acrescentar sons muito altos ao ambiente."
+      },
+      {
+        title: "Antecipe os passeios",
+        text: "Organize a saída do cão em um horário tranquilo, antes das comemorações, com guia e equipamento bem ajustado. Mantenha os gatos dentro de casa. Se o cão precisar sair mais tarde para fazer suas necessidades, espere um momento de menor barulho e acompanhe-o de perto."
+      },
+      {
+        title: "Respeite a forma como o pet procura segurança",
+        text: "Se ele escolher ficar ao seu lado, ofereça companhia tranquila. Se preferir se esconder, deixe que permaneça no refúgio. Evite tirar o gato à força de seu esconderijo, repreender vocalizações ou restringir os movimentos do animal com correntes."
+      },
+      {
+        title: "Organize os cuidados se precisar viajar",
+        text: "Combine previamente com uma pessoa de confiança ou hospedagem especializada os horários de alimentação, supervisão e higiene. Informe os hábitos do animal, suas reações ao barulho e os contatos do veterinário. Verifique se o local possui proteção contra fugas e experiência com animais medrosos."
+      },
+      {
+        title: "Converse com o veterinário sobre medo intenso",
+        text: "Se o animal já tentou fugir, se machucou ou apresentou pânico em outras festas, agende uma avaliação antes do Réveillon. Um plano individual pode incluir acompanhamento comportamental e tratamento prescrito pelo profissional. Evite administrar calmantes ou medicamentos por conta própria."
+      },
+      {
+        title: "Observe o comportamento após os fogos",
+        text: "Quando o ambiente voltar a ficar tranquilo, deixe o animal retomar suas atividades no próprio ritmo. Verifique se houve ferimentos e observe possíveis alterações persistentes de comportamento. Dificuldade para respirar, colapso ou lesões exigem atendimento veterinário imediato."
+      },
+      {
+        title: "Incentive celebrações que respeitem os animais",
+        text: "Converse com familiares, vizinhos e amigos sobre alternativas de comemoração com menos ruído. Quem apoia a causa animal também pode colaborar com lares temporários e organizações de resgate, perguntando antecipadamente quais recursos são necessários durante as festas."
+      }
+    ],
+    closing: "Ainda hoje, reserve alguns minutos para conferir a identificação do seu companheiro, preparar seu lugar de descanso e combinar os cuidados com a família. Uma festa planejada com responsabilidade pode ser mais tranquila para todos. A Focinhos Felizes deseja que cada cão e gato tenha um fim de ano acolhedor, seguro e cercado de cuidado. Imagem ilustrativa gerada por inteligência artificial."
+  },
+  {
     title: "Antes de adotar um cão ou gato: 12 perguntas para uma decisão responsável",
     subtitle: "Refletir sobre rotina, custos e compromisso ajuda a encontrar um companheiro compatível e reduz o risco de devolução.",
     category: "Adoção responsável",
