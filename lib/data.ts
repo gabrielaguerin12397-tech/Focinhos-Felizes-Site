@@ -160,6 +160,53 @@ export const donationItems: DonationProduct[] = [
 
 export const posts = [
   {
+    title: "Como ajudar uma ONG de animais: 8 formas de fazer a diferença o ano inteiro",
+    subtitle: "Doações planejadas, voluntariado e divulgação ajudam a transformar resgates em novas oportunidades de vida.",
+    category: "Proteção animal",
+    summary: "Descubra como escolher doações úteis, organizar campanhas, contribuir com tempo e apoiar cães e gatos resgatados de forma responsável.",
+    image: "/assets/blog-como-ajudar-ong-2026-12-28.png",
+    content: "Resgatar um cão ou gato é apenas o começo de uma jornada que envolve alimentação, acolhimento, atendimento veterinário e a busca por uma família responsável. Por trás de cada adoção existem muitas tarefas diárias que podem ser realizadas com o apoio da comunidade. Mesmo quem não tem condições de adotar pode participar dessa transformação.",
+    body: [
+      "As necessidades de uma organização de proteção animal variam conforme o número de animais acolhidos, os tratamentos em andamento e a disponibilidade de lares temporários. Por isso, perguntar o que está faltando antes de comprar ou arrecadar produtos é uma das maneiras mais eficientes de ajudar. Uma contribuição pequena, quando atende a uma necessidade concreta, pode ter grande valor.",
+      "O fim do ano é um bom momento para organizar um plano de solidariedade para os próximos meses. Pense em quanto tempo, dinheiro ou conhecimento você pode oferecer regularmente, sem comprometer seu próprio orçamento. Confira oito maneiras de colaborar de acordo com suas possibilidades."
+    ],
+    steps: [
+      {
+        title: "Consulte as necessidades atuais da organização",
+        text: "Entre em contato pelos canais oficiais e pergunte quais itens estão em falta, quais quantidades podem ser armazenadas e como realizar a entrega. Uma ONG pode precisar de ração para gatos adultos em um mês e material de limpeza no seguinte. Confirme as prioridades antes de mobilizar amigos ou comprar grandes volumes. Combine endereço e horário de entrega para evitar deslocamentos desnecessários."
+      },
+      {
+        title: "Doe alimentos e materiais em boas condições",
+        text: "Prefira alimentos com embalagem original intacta, identificação e validade adequada. Confirme a espécie, a faixa etária e as necessidades alimentares dos animais antes da compra. Toalhas, mantas lavadas, potes e caixas de transporte em bom estado também podem ser úteis, conforme a orientação da equipe. Separe materiais de limpeza dos alimentos e verifique se a organização aceita os itens antes de enviá-los."
+      },
+      {
+        title: "Organize uma contribuição financeira que caiba no orçamento",
+        text: "Despesas com alimentação, higiene e atendimento veterinário continuam mesmo nos meses em que há menos campanhas. Defina um valor que possa oferecer com tranquilidade e confirme os dados do destinatário em um canal oficial antes de transferir. Guarde o comprovante e acompanhe as informações de prestação de contas disponibilizadas pela entidade. Uma contribuição recorrente facilita o planejamento de despesas quando a organização oferece essa modalidade."
+      },
+      {
+        title: "Monte uma campanha de arrecadação organizada",
+        text: "Convide colegas de trabalho, familiares ou vizinhos para participar. Defina com a ONG uma lista de prioridades, um prazo e um ponto de coleta. Mantenha registro das quantidades recebidas, confira as condições dos produtos e combine o transporte. Ao concluir a entrega, informe aos participantes o resultado real da campanha, respeitando a privacidade das pessoas envolvidas."
+      },
+      {
+        title: "Ofereça seu tempo e suas habilidades",
+        text: "Voluntariado pode incluir fotografar animais para adoção, organizar materiais, ajudar com transporte previamente combinado ou apoiar atividades administrativas. Pessoas com experiência em comunicação, design ou organização também podem contribuir à distância. Pergunte quais atividades estão disponíveis, quais orientações são necessárias e quais horários a equipe consegue acompanhar. Assuma compromissos compatíveis com sua rotina."
+      },
+      {
+        title: "Divulgue animais que aguardam uma família",
+        text: "Compartilhe perfis oficiais com informações atualizadas sobre idade, personalidade, necessidades e processo de adoção. Evite prometer que um animal é adequado a qualquer família ou publicar contatos particulares sem autorização. Encaminhe interessados à equipe responsável pela adoção. Ao compartilhar campanhas de arrecadação, confirme que elas continuam ativas e que os dados de pagamento correspondem à entidade."
+      },
+      {
+        title: "Avalie a possibilidade de oferecer um lar temporário",
+        text: "Se sua casa tem espaço seguro e sua rotina permite, converse com a organização sobre acolhimento temporário. Esclareça duração prevista, alimentação, despesas veterinárias, transporte e acompanhamento. Considere a convivência com outros pets e as regras da moradia. Um acordo claro ajuda a proteger o animal e torna o compromisso viável para a família acolhedora."
+      },
+      {
+        title: "Transforme a solidariedade em um hábito",
+        text: "Escolha uma frequência realista para colaborar. Você pode organizar uma pequena coleta trimestral, apoiar uma campanha por mês ou reservar algumas horas para voluntariado. Anote os compromissos no calendário e revise suas possibilidades periodicamente. Compartilhar orientações de adoção responsável e incentivar vizinhos a manter seus próprios animais seguros também fortalece a proteção animal na comunidade."
+      }
+    ],
+    closing: "Para começar, escolha uma ação que você consiga realizar nesta semana. Conheça os canais de doação e adoção da Focinhos Felizes e consulte as prioridades da equipe. Cada contribuição responsável ajuda a construir uma rede de cuidado para cães e gatos. Com participação regular da comunidade, a solidariedade pode continuar muito além das festas de fim de ano. Imagem ilustrativa gerada por inteligência artificial."
+  },
+  {
     title: "Fogos de artifício e pets: 10 passos para proteger cães e gatos nas festas de fim de ano",
     subtitle: "Prepare a casa antes do Réveillon e ajude seu animal a enfrentar os estampidos com mais segurança.",
     category: "Bem-estar animal",
