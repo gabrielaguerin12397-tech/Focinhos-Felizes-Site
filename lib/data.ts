@@ -160,6 +160,57 @@ export const donationItems: DonationProduct[] = [
 
 export const posts = [
   {
+    title: "Férias com responsabilidade: 9 passos para organizar os cuidados com seu pet",
+    subtitle: "Planeje viagens e períodos de ausência sem comprometer o conforto, a segurança e a rotina de cães e gatos.",
+    category: "Guarda responsável",
+    summary: "Saiba como escolher um cuidador, preparar a rotina, organizar os pertences e acompanhar seu pet durante as férias.",
+    image: "/assets/blog-ferias-responsaveis-2026-12-29.png",
+    content: "As férias são uma oportunidade de descansar e conhecer novos lugares. Para quem convive com cães e gatos, também são um momento de planejamento. O animal depende de pessoas que garantam alimentação, higiene, companhia e segurança todos os dias, inclusive quando a família precisa viajar.",
+    body: [
+      "A melhor organização começa antes de reservar a viagem. Leve em consideração o comportamento do animal, a duração da ausência e as pessoas disponíveis para ajudar. Alguns pets se sentem confortáveis na própria casa com um cuidador conhecido, enquanto outros acompanham a família ou ficam em uma hospedagem previamente avaliada.",
+      "Um animal adotado recentemente pode precisar de uma rotina especialmente previsível. Converse com quem conhece seu histórico e organize os cuidados com antecedência. As nove etapas a seguir ajudam a transformar essa responsabilidade em um plano que toda a família consegue acompanhar."
+    ],
+    steps: [
+      {
+        title: "Avalie qual alternativa combina com seu animal",
+        text: "Considere três possibilidades: viajar com o pet, contratar atendimento domiciliar ou organizar hospedagem com alguém responsável. Observe como ele reage a ambientes novos, mudanças de rotina e separação. Faça uma lista das necessidades individuais e use-a para conversar com possíveis cuidadores."
+      },
+      {
+        title: "Escolha e conheça o cuidador antecipadamente",
+        text: "Combine uma visita antes da viagem para apresentar o animal, demonstrar a rotina e observar como ocorre a interação. Pergunte sobre experiência, disponibilidade, formas de supervisão e plano para imprevistos. Em hospedagens, conheça os ambientes, a proteção contra fugas, a higiene e como os animais são acomodados."
+      },
+      {
+        title: "Defina uma rotina por escrito",
+        text: "Prepare uma ficha com horários habituais de alimentação, troca de água, passeios, limpeza da caixa de areia e brincadeiras. Explique preferências e comportamentos observados, como medo de visitas ou hábito de se esconder. Combine a frequência e duração dos cuidados de acordo com as necessidades do animal, incluindo companhia e supervisão."
+      },
+      {
+        title: "Organize alimentos e pertences",
+        text: "Separe a alimentação habitual em quantidade suficiente para todo o período, com instruções claras sobre porções. Inclua potes, itens de higiene, brinquedos familiares, cama e equipamentos de passeio. Mantenha uma reserva para possíveis atrasos no retorno. Informe onde encontrar materiais adicionais caso seja necessário."
+      },
+      {
+        title: "Revise os cuidados de saúde com antecedência",
+        text: "Converse com o médico-veterinário sobre as necessidades do animal, especialmente se houver tratamento em andamento ou histórico de dificuldade com viagens. Entregue ao cuidador as instruções prescritas, os contatos de atendimento e a autorização necessária para procurar ajuda. Combine previamente como serão resolvidas as despesas de emergência."
+      },
+      {
+        title: "Prepare a segurança do local",
+        text: "Confira telas, portas, portões e frestas antes de sair. Mostre ao cuidador quais acessos precisam de atenção especial. Atualize os dados de identificação do pet e deixe uma fotografia recente disponível. Se houver outros animais na hospedagem, combine apresentações graduais e espaços individuais de descanso."
+      },
+      {
+        title: "Planeje o deslocamento caso o pet viaje junto",
+        text: "Confirme diretamente com a transportadora ou hospedagem as condições de aceitação e documentos exigidos. Escolha equipamento de transporte compatível com o animal e permita que ele se familiarize com ele antes da partida. Organize o percurso considerando pausas, conforto e supervisão. Consulte o veterinário sobre cuidados específicos para o trajeto."
+      },
+      {
+        title: "Mantenha contato durante a ausência",
+        text: "Combine uma atualização regular sobre alimentação, comportamento e atividades. Deixe um segundo contato para quando estiver indisponível e informe a previsão de retorno. Se o cuidador notar mudanças preocupantes, deve ter orientações claras para entrar em contato com o profissional responsável pelo atendimento do animal."
+      },
+      {
+        title: "Organize o retorno com tranquilidade",
+        text: "Ao chegar, reserve tempo para o reencontro e retome gradualmente os horários habituais. Pergunte ao cuidador como foram os dias e anote o que funcionou bem ou precisa ser ajustado. Essas informações ajudam a planejar futuras ausências e a escolher opções mais confortáveis para o próprio animal."
+      }
+    ],
+    closing: "Antes de fazer as malas, confira cinco pontos essenciais: responsável definido, rotina escrita, suprimentos suficientes, ambiente protegido e contatos de emergência. Se alguma dessas etapas estiver pendente, resolva antes da partida. A guarda responsável acompanha todas as fases da vida, inclusive as férias. Compartilhe esse checklist com outras famílias e ajude a fortalecer uma cultura de cuidado e prevenção do abandono. Imagem ilustrativa gerada por inteligência artificial."
+  },
+  {
     title: "Como ajudar uma ONG de animais: 8 formas de fazer a diferença o ano inteiro",
     subtitle: "Doações planejadas, voluntariado e divulgação ajudam a transformar resgates em novas oportunidades de vida.",
     category: "Proteção animal",
