@@ -160,6 +160,53 @@ export const donationItems: DonationProduct[] = [
 
 export const posts = [
   {
+    title: "Ano novo, novos hábitos: 8 atitudes para melhorar a rotina de cães e gatos",
+    subtitle: "Organize o cuidado diário com seu pet e transforme boas intenções em hábitos para o ano inteiro.",
+    category: "Bem-estar animal",
+    summary: "Um guia para organizar alimentação, brincadeiras, higiene, descanso e responsabilidades familiares no cuidado de cães e gatos.",
+    image: "/assets/blog-habitos-pets-2026-12-31.png",
+    content: "A chegada de um novo ano é uma oportunidade de rever a rotina de toda a família, incluindo os animais de estimação. Para cães e gatos, pequenas atitudes repetidas diariamente ajudam a construir um ambiente acolhedor e previsível. A proposta é escolher mudanças possíveis de manter durante todos os meses.",
+    body: [
+      "Animais resgatados podem ter histórias e necessidades muito diferentes. Alguns precisam de mais tempo para explorar a casa, enquanto outros procuram companhia e brincadeiras. Observe as preferências do seu companheiro e considere também sua idade, seu nível de atividade e as orientações veterinárias individuais.",
+      "Comece avaliando uma semana habitual: quem cuida da alimentação, quando os potes são lavados, quanto tempo existe para interação e onde o animal descansa? Essa avaliação permite identificar tarefas esquecidas e dividir responsabilidades sem sobrecarregar uma única pessoa."
+    ],
+    steps: [
+      {
+        title: "Organize um calendário de cuidados",
+        text: "Escolha um quadro, agenda ou calendário compartilhado pela família. Registre as tarefas diárias e indique o adulto responsável por cada uma. Inclua uma pessoa de apoio para os dias de trabalho prolongado ou compromissos inesperados. Ao final da semana, avalie quais tarefas precisam de ajustes."
+      },
+      {
+        title: "Cuide dos pontos de água e alimentação",
+        text: "Confira os recipientes ao longo do dia e mantenha água limpa disponível. Escolha lugares tranquilos e acessíveis, especialmente em casas com mais de um animal. Siga as porções e horários orientados pelo veterinário e organize a compra de alimentos antes que o estoque termine. Em Manaus, considere também as condições de armazenamento durante o calor."
+      },
+      {
+        title: "Reserve tempo para atividades escolhidas pelo pet",
+        text: "Observe se o cão prefere explorar cheiros durante o passeio ou brincar com objetos, e se o gato gosta de perseguir brinquedos, utilizar arranhadores ou explorar caixas. Proponha atividades compatíveis com o perfil individual, respeitando pausas e sinais de desinteresse. Distribua momentos de interação ao longo da semana."
+      },
+      {
+        title: "Revise os espaços de descanso",
+        text: "Confira se as camas estão limpas e se existem locais tranquilos onde cada animal possa descansar sem ser interrompido. Em residências com crianças, ensine que o pet deve poder se afastar quando desejar. Organize os móveis e os objetos do ambiente de modo que os espaços favoritos permaneçam acessíveis."
+      },
+      {
+        title: "Distribua as tarefas de higiene",
+        text: "Combine horários para recolher resíduos, limpar potes, cuidar das caixas de areia e lavar mantas. Organize os materiais em local próprio e mantenha os produtos fora do alcance dos animais. Faça uma revisão semanal dos acessórios para identificar desgaste ou necessidade de substituição."
+      },
+      {
+        title: "Planeje o orçamento e os compromissos veterinários",
+        text: "Reúna os registros de atendimento e converse com o veterinário sobre o acompanhamento indicado para o próximo ano. Anote os retornos recomendados e organize uma reserva financeira dentro das possibilidades da família. Tenha os contatos de atendimento disponíveis para todos os adultos responsáveis."
+      },
+      {
+        title: "Inclua as crianças de forma supervisionada",
+        text: "Convide as crianças a participar de tarefas adequadas à idade, como organizar brinquedos ou ajudar a preencher o calendário. Os adultos continuam responsáveis pelos cuidados e pela supervisão das interações. Ensine a observar quando o animal procura companhia e quando prefere ficar no próprio espaço."
+      },
+      {
+        title: "Revise suas metas a cada mês",
+        text: "Reserve um momento para avaliar como a rotina está funcionando. Identifique atividades que o animal aprecia, horários que precisam mudar e materiais que devem ser repostos. Ajuste as metas à realidade da família. Se houver mudanças importantes no comportamento ou na saúde, procure orientação veterinária."
+      }
+    ],
+    closing: "Escolha duas atitudes para começar nesta primeira semana do ano e registre quem ficará responsável por elas. Aos poucos, acrescente outras melhorias ao calendário. A Focinhos Felizes deseja que o próximo ano seja repleto de oportunidades de adoção responsável, convivência respeitosa e cuidado diário. Imagem ilustrativa gerada por inteligência artificial."
+  },
+  {
     title: "Férias com responsabilidade: 9 passos para organizar os cuidados com seu pet",
     subtitle: "Planeje viagens e períodos de ausência sem comprometer o conforto, a segurança e a rotina de cães e gatos.",
     category: "Guarda responsável",
